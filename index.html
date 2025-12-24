@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="w.css">
+</head>
+<body>
+  <div class="weather-container">
+    <h1>Weather App</h1>
+    <div id="result" class="weather-card">
+      <div class="card-content">
+        <div class="top">
+          <div class="location">Detecting your location...</div>
+          <div class="actions">
+            <button id="refreshBtn" title="Refresh">⟳</button>
+          </div>
+        </div>
+        <div class="main">
+          <img id="wIcon" class="icon" src="" alt="" hidden />
+          <div class="temp">--°C</div>
+          <div class="desc">-</div>
+        </div>
+        <div class="details" id="details"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="w.js"></script>
+</body>
+</html>
